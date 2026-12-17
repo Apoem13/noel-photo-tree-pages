@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020504">
+<title>星夜圣诞树 · Merry Christmas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<body>
+<main id="scene" aria-label="可以旋转和缩放的星夜圣诞树">
+<canvas id="sky"></canvas><div id="star"></div><div id="orbs"></div>
+</main>
+<h1>Merry Christmas</h1>
+<button id="letter" title="编辑祝福"><strong id="to"></strong><span id="message"></span></button>
+<div id="dock">
+<div class="row">
+<button id="pause" aria-label="暂停动画" title="暂停动画">Ⅱ</button>
+<button id="scatter">星云散开</button>
+<div id="colors"><button aria-label="松绿"></button><button aria-label="蜜桃"></button><button aria-label="冰蓝"></button><button aria-label="紫罗兰"></button></div>
+</div><div class="row">
+<button id="cam"><i></i>手势</button><button id="gallery">照片 <small></small></button><button id="wish">祝福</button><button id="share">分享</button><button id="hide">隐藏</button>
+</div></div>
+<div id="hint"></div>
+<section id="viewer" hidden><div id="frame"><img draggable="false" alt="圣诞相册"></div>
+<div id="viewbar"><button id="prev" aria-label="上一张">‹</button><button id="minus" aria-label="缩小">−</button><button id="resetZoom">100%</button><button id="plus" aria-label="放大">＋</button><button id="next" aria-label="下一张">›</button><button id="back">收起</button></div>
+</section>
+<aside hidden><header>手势交互<button id="fold">收起</button><button id="stop" aria-label="关闭摄像头">×</button></header>
+<div id="monitor"><video playsinline muted autoplay></video><canvas width="320" height="240"></canvas></div><div id="state"></div></aside>
+<dialog id="panel"><button class="close" aria-label="关闭">×</button><h2></h2>
+<section id="album" hidden><div id="grid"></div><p>选择一张照片查看。导入的照片仅在本页预览，刷新即清除，不会上传或随链接分享。</p>
+<button id="import">导入照片</button><button id="restore">恢复示例</button><input type="file" id="files" hidden multiple accept="image/*"></section>
+<form id="edit" hidden><label>写给<input id="recipient" required maxlength="16"></label><label>祝福语<textarea id="words" rows="5" required maxlength="88"></textarea></label>
+<p>分享链接会包含以上文字，请勿填写隐私信息。</p><button>保存祝福</button></form>
+<section id="poster" hidden><img alt="圣诞树分享海报"><p id="notice"></p><input id="url" readonly aria-label="分享链接"><a download="星夜圣诞树.png">保存海报</a><button id="copy">复制链接</button></section>
+<section id="help" hidden><p>张开手掌，让星云和照片散开。移动食指对准照片，拇指与食指捏合选中，再张开或靠近两指缩放。握拳回到圣诞树。</p><p>画面仅在当前设备识别，关闭手势即停止摄像头。</p><button id="enable">开启摄像头</button></section>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./main.js"></script></body></html>

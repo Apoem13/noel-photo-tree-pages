@@ -1,0 +1,10 @@
+https://images.unsplash.com/photo-1477601263568-180e2c6d046e
+https://images.unsplash.com/photo-1480497490787-505ec076689f
+https://images.unsplash.com/photo-1483664852095-d6cc6870702d
+https://images.unsplash.com/photo-1507181179506-598491b53db4
+https://images.unsplash.com/photo-1512389142860-9c449e58a543
+https://images.unsplash.com/photo-1512909006721-3d6018887383
+https://images.unsplash.com/photo-1513885535751-8b9238bd345a
+https://images.unsplash.com/photo-1519681393784-d120267933ba
+Google MediaPipe Hand Landmarker (float16 v1)
+https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker
