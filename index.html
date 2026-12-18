@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#020504">
 <title>星夜圣诞树 · Merry Christmas</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=2">
 <body>
 <main id="scene" aria-label="可以旋转和缩放的星夜圣诞树">
 <canvas id="sky"></canvas><div id="star"></div><div id="orbs"></div>
@@ -21,8 +21,11 @@
 <button id="cam"><i></i>手势</button><button id="gallery">照片 <small></small></button><button id="wish">祝福</button><button id="share">分享</button><button id="hide">隐藏</button>
 </div></div>
 <div id="hint"></div>
-<section id="viewer" hidden><div id="frame"><img draggable="false" alt="圣诞相册"></div>
-<div id="viewbar"><button id="prev" aria-label="上一张">‹</button><button id="minus" aria-label="缩小">−</button><button id="resetZoom">100%</button><button id="plus" aria-label="放大">＋</button><button id="next" aria-label="下一张">›</button><button id="back">收起</button></div>
+<section id="viewer" aria-label="查看照片" hidden>
+<div id="frame"><img draggable="false" alt="圣诞相册"></div>
+<button id="closePhoto" aria-label="关闭照片" title="关闭照片">×</button>
+<div id="viewHint"><span id="photoIndex" aria-live="polite"></span><span id="exitHint"></span></div>
+<div id="viewbar"><button id="prev" aria-label="上一张">‹</button><button id="minus" aria-label="缩小">−</button><button id="resetZoom">100%</button><button id="plus" aria-label="放大">＋</button><button id="next" aria-label="下一张">›</button><button id="back">返回星云</button></div>
 </section>
 <aside hidden><header>手势交互<button id="fold">收起</button><button id="stop" aria-label="关闭摄像头">×</button></header>
 <div id="monitor"><video playsinline muted autoplay></video><canvas width="320" height="240"></canvas></div><div id="state"></div></aside>
@@ -32,7 +35,7 @@
 <form id="edit" hidden><label>写给<input id="recipient" required maxlength="16"></label><label>祝福语<textarea id="words" rows="5" required maxlength="88"></textarea></label>
 <p>分享链接会包含以上文字，请勿填写隐私信息。</p><button>保存祝福</button></form>
 <section id="poster" hidden><img alt="圣诞树分享海报"><p id="notice"></p><input id="url" readonly aria-label="分享链接"><a download="星夜圣诞树.png">保存海报</a><button id="copy">复制链接</button></section>
-<section id="help" hidden><p>张开手掌，让星云和照片散开。移动食指对准照片，拇指与食指捏合选中，再张开或靠近两指缩放。握拳回到圣诞树。</p><p>画面仅在当前设备识别，关闭手势即停止摄像头。</p><button id="enable">开启摄像头</button></section>
+<section id="help" hidden><p>张开手掌，让星云和照片散开。移动食指对准照片，拇指与食指捏合选中，再张开或靠近两指缩放。</p><p>握拳一次退出大图，继续选照片。回到星云后，松开手再握拳，圣诞树就会重新聚合。</p><p>画面仅在当前设备识别，关闭手势即停止摄像头。</p><button id="enable">开启摄像头</button></section>
 </dialog>
 <div id="toast" role="status" hidden></div>
-<script type="module" src="./main.js"></script></body></html>
+<script type="module" src="./main.js?v=2"></script></body></html>
